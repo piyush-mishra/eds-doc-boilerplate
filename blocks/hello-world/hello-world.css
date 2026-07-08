@@ -17,7 +17,7 @@
   font-size: 1.125rem;
 }
 
-@media (min-width: 900px) {
+@media (width >= 900px) {
   .hello-world {
     padding: 48px 32px;
   }
