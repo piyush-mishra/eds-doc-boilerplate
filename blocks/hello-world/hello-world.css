@@ -1,0 +1,24 @@
+.hello-world {
+  padding: 32px 24px;
+  text-align: center;
+  background-color: #f0f7ff;
+  border-radius: 8px;
+  margin: 16px 0;
+}
+
+.hello-world .hello-world-content h2 {
+  color: #1a73e8;
+  margin-bottom: 12px;
+  font-size: 2rem;
+}
+
+.hello-world .hello-world-content p {
+  color: #333;
+  font-size: 1.125rem;
+}
+
+@media (min-width: 900px) {
+  .hello-world {
+    padding: 48px 32px;
+  }
+}
