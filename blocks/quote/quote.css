@@ -1,0 +1,46 @@
+.quote {
+  max-width: 900px;
+  margin: 48px auto;
+  padding: 32px;
+  border-left: 6px solid var(--link-color);
+  background: var(--light-color);
+}
+
+.quote figure {
+  margin: 0;
+}
+
+.quote blockquote {
+  margin: 0;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-m);
+  line-height: 1.35;
+}
+
+.quote blockquote p {
+  margin: 0;
+}
+
+.quote figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 24px;
+  font-size: var(--body-font-size-s);
+}
+
+.quote figcaption cite {
+  font-style: normal;
+  font-weight: 700;
+}
+
+.quote figcaption span {
+  color: #505050;
+}
+
+@media (width >= 900px) {
+  .quote {
+    padding: 48px;
+  }
+}
