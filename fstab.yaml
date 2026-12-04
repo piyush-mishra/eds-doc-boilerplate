@@ -1,5 +1,3 @@
 mountpoints:
-  /:
-    url: https://content.da.live/piyush-mishra/eds-doc-boilerplate/
-  /blog:
-    url: https://docs.google.com/document/d/1PbhFdQO35TCO7WIhdP3fFsDHdKALtG2F5c4KOOsqjcI
+  /: https://content.da.live/piyush-mishra/eds-doc-boilerplate
+  /blog: https://drive.google.com/drive/folders/1RpEiH8TwSj8JyZSvXDPwWneR5NbhRzE-
